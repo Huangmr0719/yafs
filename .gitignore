@@ -105,3 +105,5 @@ dist
 .idea
 __sandboxes__
 .jest-cache
+
+local-tasks/*.generated.js
